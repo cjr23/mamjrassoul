@@ -2,3 +2,6 @@
 image/
 bio.txt
 .claude/
+
+.vercel
+.env*
