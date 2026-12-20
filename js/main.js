@@ -22,7 +22,7 @@ var DISCS = [
   {
     id: 'mensonge', title: 'Mensonge', kind: 'Album', year: '2024',
     cover: 'assets/img/covers/mensonge.jpg', note: "l'album de l'évolution",
-    text: "Annoncé par M. le Président (2022), écarté par certaines télévisions, puis par Mam'a Rôog (2023), un appel au pardon chanté en sérère et diffusé sur RFI. Sorti au Sénégal en avril 2024 avec une caravane contre les déchets plastiques et une écoute à Nianing, puis à l'international le 1er décembre.",
+    text: "Annoncé par deux singles : M. le Président (2022), que certaines télévisions ont refusé de diffuser, et Mam'a Rôog (2023), un appel au pardon chanté en sérère et diffusé sur RFI. Sorti au Sénégal en avril 2024 avec une caravane contre les déchets plastiques et une écoute à Nianing, puis à l'international le 1er décembre.",
     facts: ["Singles : M. le Président, Mam'a Rôog", 'Masterisé en Belgique', 'Sortie internationale le 1er décembre 2024']
   },
   {
